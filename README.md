@@ -23,5 +23,6 @@ Oportunidade de **estágio em TI** (suporte técnico / infraestrutura) em Itupev
 
 ## 📫 Contato
 
+- E-mail: joaopaulomeloaleixo@gmail.com
 - LinkedIn: [João Paulo de Melo Aleixo](https://www.linkedin.com/in/joão-paulo-melo-aleixo-6024602b2/)
 - 📍 Itupeva/SP
