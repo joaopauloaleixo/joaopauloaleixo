@@ -9,11 +9,12 @@ Atualmente trabalho como **Conferente na Penske Logistics**, onde atuo com siste
 - **Suporte de TI:** hardware e manutenção básica de computadores, Windows, redes e infraestrutura básica
 - **Microsoft 365:** Word, Excel avançado, Outlook e Teams
 - **Programação:** lógica de programação, algoritmos, Git e GitHub
-- **IA aplicada:** programação assistida por IA (finalizando o curso Codex Impressionador — Hashtag Treinamentos)
+- **IA aplicada:** programação assistida por IA (certificado Codex Impressionador — Hashtag Treinamentos)
 
 ## 📚 Certificações
 
 - Excel Avançado — Etcomp Cursos (34h)
+- Codex Impressionador — Hashtag Treinamentos (4h)
 - Git e GitHub — Hashtag Treinamentos
 - Algoritmos e Lógica de Programação — Hashtag Treinamentos
 
