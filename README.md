@@ -1,16 +1,27 @@
-## Hi there 👋
+# Olá, eu sou o João Paulo 👋
 
-<!--
-**joaopauloaleixo/joaopauloaleixo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de **Análise e Desenvolvimento de Sistemas** na Faculdade Anchieta (Jundiaí/SP), em transição para a área de tecnologia, com foco em **suporte de TI e infraestrutura**.
 
-Here are some ideas to get you started:
+Atualmente trabalho como **Conferente na Penske Logistics**, onde atuo com sistemas informatizados, controle de equipamentos e informações e atendimento a equipes e distribuidores — experiência que me deu base forte em organização, processos e comunicação.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ O que eu sei
+
+- **Suporte de TI:** hardware e manutenção básica de computadores, Windows, redes e infraestrutura básica
+- **Microsoft 365:** Word, Excel avançado, Outlook e Teams
+- **Programação:** lógica de programação, algoritmos, Git e GitHub
+- **IA aplicada:** programação assistida por IA (finalizando o curso Codex Impressionador — Hashtag Treinamentos)
+
+## 📚 Certificações
+
+- Excel Avançado — Etcomp Cursos (34h)
+- Git e GitHub — Hashtag Treinamentos
+- Algoritmos e Lógica de Programação — Hashtag Treinamentos
+
+## 🎯 Buscando
+
+Oportunidade de **estágio em TI** (suporte técnico / infraestrutura) em Itupeva, Jundiaí e região, ou remoto.
+
+## 📫 Contato
+
+- LinkedIn: [João Paulo de Melo Aleixo](https://www.linkedin.com/in/joão-paulo-melo-aleixo-6024602b2/)
+- 📍 Itupeva/SP
